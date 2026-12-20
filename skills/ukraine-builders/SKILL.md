@@ -1,6 +1,6 @@
 ---
 name: ukraine-builders
-description: Answers questions about Ukraine reconstruction tenders, signed contracts, buyers, sectors and upcoming projects from Ukraine Builders live procurement data: open tenders from Prozorro, the World Bank, EU TED and the EBRD, signed contracts from Prozorro, and upcoming projects from the World Bank and EBRD, refreshed daily. Use when someone asks what reconstruction tenders are open in Ukraine, who won a contract, which buyers or sectors are active, or how to find opportunities to supply or bid.
+description: "Answers questions about Ukraine reconstruction tenders, signed contracts, buyers, sectors and upcoming projects from Ukraine Builders live procurement data: open tenders from Prozorro, the World Bank, EU TED and the EBRD, signed contracts from Prozorro, and upcoming projects from the World Bank and EBRD, refreshed daily. Use when someone asks what reconstruction tenders are open in Ukraine, who won a contract, which buyers or sectors are active, or how to find opportunities to supply or bid."
 metadata:
   category: everyday-assistant
 ---
