@@ -17,5 +17,7 @@ Requires Node.js 22.20 or higher for the skills CLI.
 - Site: https://ukrainebuilders.com
 - Tender checker: https://ukrainebuilders.com/tools/tender-checker
 - Developers and data access: https://ukrainebuilders.com/developers
+- Pro daily alerts: https://ukrainebuilders.com/alerts
+- Managed screening: https://ukrainebuilders.com/managed
 
 Data reuse is subject to the applicable original-source terms. Attribute Ukraine Builders and the original source. See [Data sources and methodology](https://ukrainebuilders.com/data-sources) for details. The skill files in this repository are MIT-licensed (see LICENSE); that licence covers the skill text, not the procurement data. This is information only, not legal or financial advice; verify every notice at its official source before acting.
